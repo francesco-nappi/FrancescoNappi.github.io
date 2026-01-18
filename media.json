@@ -1,0 +1,14 @@
+[
+  {
+    "type": "image",
+    "src": "media/example1.jpg"
+  },
+  {
+    "type": "image",
+    "src": "media/example2.jpg"
+  },
+  {
+    "type": "video",
+    "src": "media/example_video.mp4"
+  }
+]
